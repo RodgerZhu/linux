@@ -1858,6 +1858,7 @@ enum fault_flag {
 	FAULT_FLAG_UNSHARE =		1 << 10,
 	FAULT_FLAG_ORIG_PTE_VALID =	1 << 11,
 	FAULT_FLAG_VMA_LOCK =		1 << 12,
+	FAULT_FLAG_DEC =		1 << 13,
 };
 
 typedef unsigned int __bitwise zap_flags_t;
@@ -1959,6 +1960,7 @@ enum {
 	 * hinting faults.
 	 */
 	FOLL_HONOR_NUMA_FAULT = 1 << 12,
+	FOLL_LONGTERM_DEC = 1 << 13,
 
 	/* See also internal only FOLL flags in mm/internal.h */
 };
